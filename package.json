@@ -371,7 +371,7 @@
     "globals": "^15.14.0",
     "jest": "^29.7.0",
     "jest-environment-jsdom": "^30.4.1",
-    "jest-junit": "^16.0.0",
+    "jest-junit": "^17.0.0",
     "lodash.debounce": "^4.0.8",
     "markdown-it": "^14.1.1",
     "nanoid": "^5.0.9",
