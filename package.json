@@ -353,7 +353,7 @@
     "@types/lodash.debounce": "^4.0.9",
     "@types/markdown-it": "^14.1.2",
     "@types/vscode": "~1.86.0",
-    "@vscode/test-web": "^0.0.65",
+    "@vscode/test-web": "^0.0.80",
     "@vscode/vsce": "^3.2.1",
     "abort-controller": "^3.0.0",
     "color-string": "^1.9.1",
